@@ -1,0 +1,10 @@
+# Fibonacci Sequence in Velvet
+remember 0 as a
+remember 1 as b
+
+repeat 10 times
+  say a
+  remember a plus b as next_value
+  set a to b
+  set b to next_value
+end

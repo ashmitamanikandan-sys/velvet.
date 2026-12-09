@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#140F13" />
+  <meta name="description" content="velvet. — Code in your own words. An expressive, human-first educational programming language and creative environment." />
+  <title>velvet. — Code in your own words.</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles/velvet.css" />
+</head>
+<body>
+  <a href="#app-root" class="skip-link">Skip to main content</a>
+
+  <header class="topbar">
+    <button class="brand-btn" data-nav="home" aria-label="Velvet Home">
+      <span class="brand-logo">velvet.</span>
+      <span class="brand-tagline">Code in your own words.</span>
+    </button>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <button class="nav-link" data-nav="home" aria-current="page">Home</button>
+      <button class="nav-link" data-nav="studio">Studio</button>
+      <button class="nav-link" data-nav="academy">Academy</button>
+      <button class="nav-link" data-nav="creative">Creative</button>
+      <button class="nav-link" data-nav="library">Library</button>
+      <button class="nav-link" data-nav="docs">Documentation</button>
+    </nav>
+
+    <div class="topbar-actions">
+      <span id="offline-indicator" class="status-pill" aria-live="polite">Ready · Local</span>
+      <button id="open-palette-btn" class="btn btn-sm" title="Command Palette (Ctrl+K or Cmd+K)" aria-label="Open command palette">
+        Commands <span class="kbd">Ctrl+K</span>
+      </button>
+      <button id="open-settings-btn" class="btn btn-sm" aria-label="Open settings">Settings</button>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-main" tabindex="-1"></main>
+
+  <div id="modal-root"></div>
+  <input type="file" id="vlt-file-input" accept=".vlt,.txt" hidden aria-hidden="true" />
+
+  <script type="module" src="./src/ui/app.js"></script>
+</body>
+</html>

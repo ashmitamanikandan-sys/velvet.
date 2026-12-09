@@ -1,0 +1,6 @@
+# Hello World in Velvet
+remember "world" as name
+
+repeat 3 times
+  say "Hello, " + name
+end

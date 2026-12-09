@@ -1,0 +1,11 @@
+# Lists and Functions in Velvet
+remember ["apple", "banana", "orange"] as fruits
+add "mango" to fruits
+say "First fruit: " + item 1 of fruits
+say "Sorted: " + sorted(fruits)
+
+define square with number
+  return number multiplied by number
+end
+
+say "5 squared is " + square(5)

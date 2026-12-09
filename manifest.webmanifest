@@ -1,0 +1,9 @@
+{
+  "name": "velvet.",
+  "short_name": "velvet.",
+  "description": "Code in your own words. Human-first educational programming language and creative environment.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#140F13",
+  "theme_color": "#140F13"
+}

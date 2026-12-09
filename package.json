@@ -1,0 +1,28 @@
+{
+  "name": "velvet-lang",
+  "version": "0.1.0",
+  "description": "Velvet (velvet.) — Code in your own words. A human-first educational programming language, studio, visual debugger, and creative environment.",
+  "type": "module",
+  "main": "./src/core/index.js",
+  "bin": {
+    "velvet": "./bin/velvet.js"
+  },
+  "scripts": {
+    "test": "node --test tests/unit/*.test.js",
+    "test:all": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "serve": "node scripts/dev-server.js",
+    "cli": "node bin/velvet.js"
+  },
+  "keywords": [
+    "programming-language",
+    "educational",
+    "interpreter",
+    "debugger",
+    "creative-coding",
+    "natural-language"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+# Geometric Flower (Run in Velvet Creative / Studio)
+set canvas size to 560 by 400
+make the background "#140F13"
+move by 280, 200
+set the stroke colour to "#F2E8DA"
+set stroke width to 1.5
+
+count from 1 to 18 as petal
+  set the fill colour to "#C995AA"
+  draw a circle at 70, 0 with radius 42
+  rotate by 20 degrees
+end
